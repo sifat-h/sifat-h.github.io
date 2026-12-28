@@ -4,7 +4,7 @@
 <title>Sifat Hasan — Mechanical &amp; Aerospace Engineer</title>
 <meta name="description" content="Mechanical and aerospace engineer in Toronto. SolidWorks and AutoCAD design, prototype fabrication, testing, data acquisition and Python test automation.">
 <style>
-:root{--bg:#f2f5f9;--fg:#14202e;--mut:#5b6b7e;--ac:#1f6feb;--card:#fff;--bd:#dde4ee;--r:14px;--f:system-ui,-apple-system,"Segoe UI",sans-serif}
+:root{--bg:#f2f5f9;--fg:#14202e;--mut:#5b6b7e;--ac:#2c6e63;--card:#fff;--bd:#dde4ee;--r:14px;--f:system-ui,-apple-system,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--f)}
 a{color:var(--ac);text-decoration:none}a:hover{text-decoration:underline}
@@ -52,8 +52,11 @@ ul.rs{padding:0;margin:0;counter-reset:r}.rs li{list-style:none;padding:14px 16p
 .cert h3{font-size:1rem}.cert p{margin:2px 0 0}
 a.doc{color:inherit;transition:transform .15s,border-color .15s}a.card{display:block}
 a.doc:hover{text-decoration:none;border-color:var(--ac);transform:translateY(-2px)}
-a.doc h3::after{content:" ↗";color:var(--ac);font-weight:400}
 footer{padding:28px 0;color:var(--mut);font-size:.85rem}
+.feat{grid-column:1/-1}.card.feat img.fig{height:240px}
+.feat h3{font-size:1.35rem}.feat .p{padding:26px}
+@media(min-width:700px){#projects .g2{grid-template-columns:1fr 1fr}}
+@media(min-width:1100px){a.feat{display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}.card.feat img.fig{height:100%;min-height:320px;padding:18px;border-bottom:0;border-right:1px solid var(--bd)}}
 @media(min-width:900px){
 .nav{position:fixed;inset:0 auto 0 0;width:240px;border:0}
 .nav .w{flex-direction:column;align-items:flex-start;height:100%;padding:36px 28px;gap:14px;overflow:visible}
@@ -98,7 +101,7 @@ main,footer{margin-left:240px}}
 
 <!-- --- Projects --- -->
 <section id="projects"><h2 data-n="03">Selected projects</h2><div class="g g2">
-<a class="card doc" href="https://doi.org/10.32920/26862367.v1" target="_blank" rel="noopener"><img class="fig" src="image/Projects/Gimbal System Assembly.png" alt="Gimbal system assembly"><div class="p"><div class="tags"><i>Mechanical design</i><i>SolidWorks</i><i>DAQ</i><i>Python</i></div><h3>Aircraft Cabin ANC — Actuator Gimbal System</h3><p class="m">MEng thesis · TMU · 2022–2023</p><p>Designed a gimbal-mounted actuator mechanism and automated test methods for an active noise cancellation system, with a Python DAQ and control framework for repeatable acoustic experiments.</p></div></a>
+<a class="card doc feat" href="https://doi.org/10.32920/26862367.v1" target="_blank" rel="noopener"><img class="fig" src="image/Projects/Gimbal System Assembly.png" alt="Gimbal system assembly"><div class="p"><div class="tags"><i>Mechanical design</i><i>SolidWorks</i><i>DAQ</i><i>Python</i></div><h3>Aircraft Cabin ANC — Actuator Gimbal System</h3><p class="m">MEng thesis · TMU · 2022–2023</p><p>Designed a gimbal-mounted actuator mechanism and automated test methods for an active noise cancellation system, with a Python DAQ and control framework for repeatable acoustic experiments.</p></div></a>
 <a class="card doc" href="https://doi.org/10.1121/10.0027287" target="_blank" rel="noopener"><img class="fig" src="image/Projects/frequency vs noise level.png" alt="Adaptive zone of quiet"><div class="p"><div class="tags"><i>Signal processing</i><i>Published</i></div><h3>Adaptive Zone-Based ANC for a Moving Target</h3><p class="m">JASA vol. 155 · 2024</p><p>A zone-based adaptive ANC approach that tracks a moving quiet zone in real time, presented at the Acoustical Society of America meeting.</p></div></a>
 <div class="card"><img class="fig" src="image/Projects/NN.png" alt="GAN result"><div class="p"><div class="tags"><i>Machine learning</i><i>Computer vision</i></div><h3>Satellite Image Translation via Conditional GAN</h3><p class="m">Independent project · 2021</p><p>Trained and evaluated a Pix2Pix conditional GAN for satellite-to-map translation on the UC Berkeley maps dataset (2,194 pairs) to study performance and limitations.</p></div></div>
 <a class="card doc" href="https://doi.org/10.17148/IARJSET.2021.8108" target="_blank" rel="noopener"><div class="p"><div class="tags"><i>Embedded</i><i>Published</i></div><h3>Integration of Mechanical Systems with IoT</h3><p class="m">IARJSET vol. 8 · 2021</p><p>Connecting mechanical subsystems to IoT sensing and control layers for remote monitoring and actuation.</p></div></a>
@@ -127,7 +130,7 @@ main,footer{margin-left:240px}}
 <section id="certifications"><h2 data-n="06">Certifications</h2><div class="g certs">
 <div class="cert"><div class="lg" data-s="ibm" data-i="ibm" data-n="IBM"></div><div><h3>IBM Applied AI Professional Certificate</h3><p class="m">IBM · Coursera</p></div></div>
 <div class="cert"><div class="lg" data-s="georgiatech" data-n="Georgia Tech"></div><div><h3>Control of Mobile Robots</h3><p class="m">Georgia Tech · Coursera</p></div></div>
-<div class="cert"><div class="lg" data-s="umich" data-n="University of Michigan"></div><div><h3>Python Programming &amp; Data Handling</h3><p class="m">University of Michigan · Coursera</p></div></div>
+<div class="cert"><div class="lg" data-s="python" data-i="python" data-n="University of Michigan"></div><div><h3>Python Programming &amp; Data Handling</h3><p class="m">University of Michigan · Coursera</p></div></div>
 <div class="cert"><div class="lg" data-s="coursera" data-i="coursera" data-n="Coursera Project Network"></div><div><h3>Computer Vision with OpenCV</h3><p class="m">Coursera Project Network</p></div></div>
 <div class="cert"><div class="lg" data-s="google" data-i="google" data-n="Google"></div><div><h3>Google Digital Marketing Certification</h3><p class="m">Google</p></div></div>
 </div></section>
